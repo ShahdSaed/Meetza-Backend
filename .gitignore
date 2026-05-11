@@ -1,0 +1,5 @@
+node_modules/
+.env
+coverage/
+python-ai-service/cache/
+src/config/service.json
